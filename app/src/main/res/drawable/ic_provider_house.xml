@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="28"
+    android:viewportHeight="28">
+    <!-- Ikon rumah bergaris gelap + figur oranye sesuai kartu Daftar sebagai Penyedia (12) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M4,13 L14,5 L24,13 M7,11.5 V22.5 H21 V11.5"
+        android:strokeWidth="2.2"
+        android:strokeColor="#14262E"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#F07F2D"
+        android:pathData="M14,14m-2.3,0a2.3,2.3 0,1 1,4.6 0a2.3,2.3 0,1 1,-4.6 0" />
+    <path
+        android:fillColor="#F07F2D"
+        android:pathData="M10.5,21.5 C10.5,19 12,17.8 14,17.8 C16,17.8 17.5,19 17.5,21.5 Z" />
+</vector>

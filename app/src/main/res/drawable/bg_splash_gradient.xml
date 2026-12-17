@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- Gradasi hijau vertikal: terang di atas (#17A590), hijau utama di tengah (#0E8573), gelap di bawah (#123F45) -->
+    <gradient
+        android:angle="270"
+        android:centerColor="@color/sibantu_primary"
+        android:centerY="0.44"
+        android:endColor="@color/sibantu_primary_deep"
+        android:startColor="@color/sibantu_teal_gradient_start"
+        android:type="linear" />
+</shape>

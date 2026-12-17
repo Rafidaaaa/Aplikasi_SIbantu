@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SiBantu</string>
+
+    <!-- Splash Screen (01) -->
+    <string name="splash_title">SiBantu</string>
+    <string name="splash_subtitle">Jasa lokal Bengkalis</string>
+    <string name="splash_region">Bengkalis, Riau</string>
+    <string name="cd_logo_sibantu">Logo SiBantu</string>
+
+    <!-- Onboarding (02-04) -->
+    <string name="onboarding_step_first">1 dari 3</string>
+    <string name="onboarding_step_last">3 dari 3</string>
+    <string name="onboarding_skip">Lewati</string>
+    <string name="onboarding_next">Lanjutkan</string>
+    <string name="onboarding_start">Mulai Sekarang</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_onboarding_illustration">Ilustrasi pengenalan SiBantu</string>
+
+    <string name="onboarding_1_title_dark">Temukan</string>
+    <string name="onboarding_1_title_primary">Jasa Terpercaya</string>
+    <string name="onboarding_1_desc">Cari berbagai layanan lokal di Bengkalis dengan mudah dan aman.</string>
+
+    <string name="onboarding_2_title_dark">Tawarkan</string>
+    <string name="onboarding_2_title_primary">Jasa Anda</string>
+    <string name="onboarding_2_desc">Punya keahlian atau usaha? Daftarkan layanan Anda dan jangkau lebih banyak pelanggan.</string>
+
+    <string name="onboarding_3_title_dark">Satu Aplikasi</string>
+    <string name="onboarding_3_title_primary">Dua Peran</string>
+    <string name="onboarding_3_desc">Kamu bisa mencari jasa atau menjadi penyedia jasa dalam satu aplikasi.</string>
+
+    <!-- Login (09) -->
+    <string name="login_title_new">Selamat Datang</string>
+    <string name="login_title_returning">Selamat Datang Kembali</string>
+    <string name="login_subtitle">Masuk ke akun SiBantu untuk memesan\natau menawarkan jasa.</string>
+    <string name="hint_full_name">Nama lengkap</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_phone">Nomor telepon</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Konfirmasi password</string>
+    <string name="login_remember_me">Ingat saya</string>
+    <string name="login_forgot_password">Lupa password?</string>
+    <string name="login_button">Masuk</string>
+    <string name="login_button_loading">Memproses...</string>
+    <string name="login_no_account">Belum punya akun?</string>
+    <string name="login_go_register">Daftar</string>
+    <string name="cd_toggle_password">Tampilkan atau sembunyikan password</string>
+
+    <!-- Registrasi (10) -->
+    <string name="register_badge">Akun Baru</string>
+    <string name="register_title">Daftar</string>
+    <string name="register_subtitle">Buat akun SiBantu untuk memesan\njasa lokal.</string>
+    <string name="register_button">Daftar</string>
+    <string name="register_button_loading">Mendaftar...</string>
+    <string name="register_has_account">Sudah punya akun?</string>
+    <string name="register_go_login">Masuk</string>
+
+    <!-- Validasi Auth -->
+    <string name="error_name_required">Nama lengkap wajib diisi.</string>
+    <string name="error_email_required">Email wajib diisi.</string>
+    <string name="error_email_invalid">Format email tidak valid.</string>
+    <string name="error_phone_required">Nomor telepon wajib diisi.</string>
+    <string name="error_phone_invalid">Nomor telepon minimal 9 digit angka.</string>
+    <string name="error_password_required">Password wajib diisi.</string>
+    <string name="error_password_min">Password minimal 8 karakter.</string>
+    <string name="error_confirm_password_required">Konfirmasi password wajib diisi.</string>
+    <string name="error_confirm_password_mismatch">Konfirmasi password tidak sama.</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_orders">Pesanan</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Beranda (05 & 11) -->
+    <string name="home_greeting_guest">Halo, Selamat datang</string>
+    <string name="home_greeting_user">Halo, %1$s</string>
+    <string name="home_headline">Cari jasa apa hari ini?</string>
+    <string name="home_search_hint">Cari layanan atau penyedia</string>
+    <string name="home_banner_title">Penyedia terverifikasi, pembayaran aman lewat escrow</string>
+    <string name="home_banner_subtitle">Dana diteruskan setelah pekerjaan selesai</string>
+    <string name="home_section_categories">Kategori</string>
+    <string name="home_section_recommendations">Rekomendasi Jasa</string>
+    <string name="home_see_all">Lihat semua</string>
+    <string name="home_show_less">Tampilkan ringkas</string>
+    <string name="home_categories_retry">Gagal memuat kategori. Ketuk untuk coba lagi.</string>
+    <string name="home_price_starting">Mulai dari</string>
+    <string name="home_badge_ready">Ready</string>
+    <string name="home_badge_not_ready">Not Ready</string>
+    <string name="home_empty_search">Layanan atau penyedia tidak ditemukan.</string>
+    <string name="home_section_search_results">Hasil Pencarian</string>
+    <string name="home_services_retry">Gagal memuat layanan. Ketuk untuk coba lagi.</string>
+    <string name="home_services_empty">Belum ada layanan aktif tersedia saat ini.</string>
+    <string name="home_search_empty_query">Layanan dengan kata kunci \"%1$s\" tidak ditemukan.</string>
+
+    <!-- Katalog, Daftar Layanan, Detail Layanan, Detail Penyedia -->
+    <string name="catalog_all_services_title">Semua Layanan</string>
+    <string name="catalog_all_providers_title">Penyedia Terverifikasi</string>
+    <string name="catalog_tab_services">Layanan</string>
+    <string name="catalog_tab_providers">Penyedia</string>
+    <string name="catalog_filter_ready_only">Hanya Ready</string>
+    <string name="catalog_search_hint">Cari nama layanan atau keahlian...</string>
+    <string name="catalog_count_services">%1$d layanan aktif tersedia</string>
+    <string name="catalog_count_providers">%1$d penyedia terverifikasi</string>
+    <string name="catalog_empty_category">Belum ada layanan aktif pada kategori ini.</string>
+    <string name="catalog_empty_services">Belum ada layanan aktif tersedia.</string>
+    <string name="catalog_empty_providers">Belum ada penyedia terverifikasi tersedia.</string>
+    <string name="catalog_retry">Coba Lagi</string>
+    <string name="catalog_rating_new">Baru</string>
+    <string name="catalog_review_count">(%1$d ulasan)</string>
+    <string name="catalog_provider_verified_short">Penyedia Terverifikasi</string>
+    <string name="catalog_services_count_label">%1$d layanan</string>
+
+    <!-- Detail Layanan -->
+    <string name="service_detail_title">Detail Layanan</string>
+    <string name="service_detail_section_desc">Deskripsi Layanan</string>
+    <string name="service_detail_no_desc">Belum ada deskripsi tambahan untuk layanan ini.</string>
+    <string name="service_detail_section_provider">Penyedia Jasa</string>
+    <string name="service_detail_view_provider">Lihat Profil Penyedia</string>
+    <string name="service_detail_escrow_note">Penyedia ini telah lolos verifikasi admin SiBantu. Pembayaran layanan nantinya dilindungi sistem escrow.</string>
+
+    <!-- Detail Penyedia -->
+    <string name="provider_detail_title">Profil Penyedia</string>
+    <string name="provider_detail_verified_badge">Terverifikasi Admin</string>
+    <string name="provider_detail_section_about">Tentang Penyedia</string>
+    <string name="provider_detail_section_skills">Keahlian</string>
+    <string name="provider_detail_section_experience">Pengalaman Kerja</string>
+    <string name="provider_detail_section_area">Wilayah Layanan</string>
+    <string name="provider_detail_section_services">Layanan yang Ditawarkan</string>
+    <string name="provider_detail_section_reviews">Ulasan Pelanggan</string>
+    <string name="provider_detail_no_services">Penyedia belum memiliki layanan aktif.</string>
+    <string name="provider_detail_no_reviews">Belum ada ulasan dari pelanggan.</string>
+    <string name="provider_detail_privacy_note">Kontak dan dokumen pribadi penyedia dijaga kerahasiaannya oleh SiBantu.</string>
+    <string name="cd_notifications">Notifikasi</string>
+    <string name="cd_search">Cari layanan</string>
+    <string name="cd_banner">Banner layanan terverifikasi SiBantu</string>
+    <string name="cd_provider_photo">Foto penyedia jasa</string>
+
+    <!-- Chat (06) -->
+    <string name="chat_title">Chat</string>
+    <string name="chat_subtitle">Percakapan dengan penyedia terkait pesananmu</string>
+    <string name="chat_search_hint">Cari nama penyedia atau kode pesanan</string>
+    <string name="chat_filter_all">Semua</string>
+    <string name="chat_filter_unread">Belum Dibaca</string>
+    <string name="chat_empty_title">Belum ada pesan masuk</string>
+    <string name="chat_empty_desc">Obrolan dengan penyedia jasa akan otomatis muncul di sini saat kamu menghubungi penyedia.</string>
+
+    <!-- Pesanan Saya (07) -->
+    <string name="orders_title">Pesanan Saya</string>
+    <string name="orders_subtitle">Pantau semua pesananmu di sini</string>
+    <string name="orders_status_pending">Menunggu</string>
+    <string name="orders_status_confirmed">Dikonfirmasi</string>
+    <string name="orders_status_in_progress">Dikerjakan</string>
+    <string name="orders_status_awaiting">Menunggu Konfirmasi</string>
+    <string name="orders_status_completed">Selesai</string>
+    <string name="orders_status_cancelled">Batal</string>
+    <string name="orders_empty_title">Belum ada pesanan</string>
+    <string name="orders_empty_desc">Pesanan yang baru kamu buat bakal muncul di sini.</string>
+
+    <!-- Profil Tamu (08) & Login (12) -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_subtitle">Akses akun dan pesananmu di SiBantu</string>
+    <string name="profile_guest_title">Yuk, masuk ke akunmu</string>
+    <string name="profile_guest_desc">Masuk atau daftar akun dulu sebelum memesan jasa, menghubungi penyedia, dan memantau pesananmu.</string>
+    <string name="action_login_now">Masuk Sekarang</string>
+    <string name="action_register_now">Daftar Akun Baru</string>
+    <string name="profile_provider_cta_title">Punya keahlian atau usaha?</string>
+    <string name="profile_provider_cta_desc">Tawarkan jasamu dan jangkau pelanggan di sekitar Bengkalis.</string>
+    <string name="profile_provider_cta_button">Daftar sebagai Penyedia</string>
+    <string name="profile_menu_edit">Ubah Profil</string>
+    <string name="profile_menu_help">Pusat Bantuan</string>
+    <string name="profile_menu_terms">Syarat dan Ketentuan</string>
+    <string name="profile_menu_about">Tentang SiBantu</string>
+    <string name="profile_logout">Keluar</string>
+    <string name="cd_avatar">Foto profil pengguna</string>
+
+    <!-- Status Verifikasi di Profil -->
+    <string name="profile_provider_pending_badge">Menunggu Verifikasi</string>
+    <string name="profile_provider_pending_title">Pendaftaran Penyedia Terkirim</string>
+    <string name="profile_provider_pending_desc">Admin sedang memeriksa data dan KTP kamu (%1$s). Pengajuan tidak dapat dikirim ulang selama verifikasi.</string>
+    <string name="profile_provider_view_status">Lihat Status Verifikasi</string>
+    <string name="profile_provider_approved_title">Akun Penyedia Disetujui</string>
+    <string name="profile_provider_approved_desc">Akun penyediamu sudah terverifikasi admin. Kelola layanan dan pesananmu di Dashboard Penyedia.</string>
+    <string name="profile_provider_open_dashboard">Buka Dashboard Penyedia</string>
+    <string name="profile_provider_mode_active_title">Sedang di Mode Penyedia</string>
+    <string name="profile_provider_mode_active_desc">Kamu dapat berganti kembali ke mode Pencari Jasa kapan saja tanpa daftar ulang.</string>
+    <string name="profile_provider_back_seeker">Kembali ke Mode Pencari</string>
+    <string name="profile_provider_rejected_badge">Pengajuan Ditolak</string>
+    <string name="profile_provider_rejected_title">Pendaftaran Penyedia Ditolak</string>
+    <string name="profile_provider_rejected_desc">Pengajuan penyedia belum disetujui admin. Periksa kembali data dan KTP untuk mengirim ulang.</string>
+    <string name="profile_provider_rejection_reason_format">Alasan penolakan: %1$s</string>
+    <string name="profile_provider_resubmit_button">Daftar Ulang Penyedia</string>
+    <string name="profile_refresh_status_cd">Segarkan status penyedia dari server</string>
+    <string name="profile_provider_status_title">Status Penyedia</string>
+    <string name="profile_provider_checking">Memeriksa status dari server...</string>
+    <string name="profile_provider_checking_desc">Mengambil status verifikasi penyedia terbaru dari server SiBantu.</string>
+    <string name="profile_provider_verifying_button">Memverifikasi...</string>
+    <string name="profile_provider_error_title">Gagal Memeriksa Status Penyedia</string>
+    <string name="profile_provider_retry_status">Muat Ulang Status</string>
+
+    <!-- Dashboard Penyedia (15_beranda_penyedia.png) -->
+    <string name="provider_dash_verifying_overlay">Memverifikasi status penyedia dari server...</string>
+    <string name="provider_dash_status_verified_ok">Status penyedia terverifikasi aktif.</string>
+    <string name="provider_dash_revoked_pending">Status penyedia berubah menjadi Menunggu Verifikasi. Kembali ke Profil.</string>
+    <string name="provider_dash_revoked_rejected">Akses Dashboard penyedia dicabut karena status Ditolak admin. Kembali ke Profil.</string>
+    <string name="provider_dash_default_skill">Penyedia Jasa</string>
+    <string name="provider_dash_toggle_cd">Ubah status ketersediaan Ready atau Belum Ready</string>
+    <string name="provider_dash_not_ready">Belum Ready</string>
+    <string name="provider_dash_verified">Terverifikasi</string>
+    <string name="provider_dash_ready_hint_off">Aktif setelah tambah jasa</string>
+    <string name="provider_dash_ready_hint_off_with_services">Belum menerima pesanan baru</string>
+    <string name="provider_dash_ready_hint_on">Siap menerima pesanan</string>
+    <string name="provider_dash_stat_loading">—</string>
+    <string name="provider_dash_balance_label">Saldo saat ini</string>
+    <string name="provider_dash_balance_zero">Rp 0</string>
+    <string name="provider_dash_stat_new">Pesanan baru</string>
+    <string name="provider_dash_stat_in_progress">Dikerjakan</string>
+    <string name="provider_dash_stat_completed">Selesai</string>
+    <string name="provider_dash_stat_rating">Rating</string>
+    <string name="provider_dash_area_title">Area Layanan</string>
+    <string name="provider_dash_area_action">Atur area</string>
+    <string name="provider_dash_area_unset">• Belum diatur</string>
+    <string name="provider_dash_area_add_pill">+ Atur area layanan</string>
+    <string name="provider_dash_cta_title">Mulai tawarkan jasamu</string>
+    <string name="provider_dash_cta_desc">Akunmu sudah terverifikasi. Tambahkan jasa pertamamu agar tampil di katalog dan status Ready bisa diaktifkan.</string>
+    <string name="provider_dash_cta_button">Tambah Jasa</string>
+    <string name="provider_dash_access_denied">Dashboard Penyedia hanya dapat dibuka jika status penyedia sudah Disetujui.</string>
+
+    <!-- Halaman Kosong Sementara Penyedia -->
+    <string name="provider_placeholder_add_service_title">Tambah Jasa</string>
+    <string name="provider_placeholder_add_service_desc">Halaman Tambah Jasa masih kosong dan akan dilengkapi pada tahap berikutnya.</string>
+    <string name="provider_placeholder_area_title">Atur Area Layanan</string>
+    <string name="provider_placeholder_area_desc">Halaman Atur Area Layanan masih kosong dan akan dilengkapi pada tahap berikutnya.</string>
+
+    <!-- Formulir Penyedia (13) -->
+    <string name="provider_form_title">Formulir Penyedia</string>
+    <string name="provider_form_info">Lengkapi data ini agar akunmu bisa diverifikasi admin sebelum menerima pesanan jasa.</string>
+    <string name="provider_section_account">Data Akun</string>
+    <string name="provider_autofill_badge">Terisi otomatis</string>
+    <string name="provider_section_personal">Data Diri</string>
+    <string name="provider_label_gender">Jenis kelamin</string>
+    <string name="provider_gender_male">Laki-laki</string>
+    <string name="provider_gender_female">Perempuan</string>
+    <string name="provider_label_district">Kecamatan</string>
+    <string name="provider_hint_district">Pilih kecamatan</string>
+    <string name="provider_district_bengkalis">Kec. Bengkalis</string>
+    <string name="provider_district_bantan">Kec. Bantan</string>
+    <string name="provider_label_village">Desa / Kelurahan</string>
+    <string name="provider_hint_village">Contoh: Kel. Bengkalis Kota</string>
+    <string name="provider_label_address">Alamat lengkap</string>
+    <string name="provider_hint_address">Masukkan jalan, nomor rumah, RT/RW</string>
+    <string name="provider_label_experience">Pengalaman kerja (opsional)</string>
+    <string name="provider_hint_experience">Ceritakan keahlian, lama bekerja, atau jenis jasa yang dikuasai</string>
+    <string name="provider_section_documents">Dokumen</string>
+    <string name="provider_label_ktp">Foto KTP asli (wajib)</string>
+    <string name="provider_ktp_upload_title">Unggah Foto KTP</string>
+    <string name="provider_ktp_upload_subtitle">Pastikan NIK dan foto terlihat jelas</string>
+    <string name="provider_ktp_selected">Foto KTP siap dikirim</string>
+    <string name="provider_ktp_change">Ganti Foto</string>
+    <string name="provider_ktp_privacy_note">Foto KTP disimpan privat dan hanya dapat dilihat admin untuk verifikasi.</string>
+    <string name="provider_label_supporting">Dokumen pendukung (opsional)</string>
+    <string name="provider_supporting_title">Pilih file pendukung</string>
+    <string name="provider_supporting_subtitle">CV, sertifikat, atau portofolio</string>
+    <string name="provider_supporting_change">Ketuk untuk mengganti file</string>
+    <string name="provider_terms_text">Saya menyetujui syarat dan ketentuan serta menyatakan seluruh data yang dikirim benar.</string>
+    <string name="provider_submit_button">Kirim</string>
+    <string name="provider_submit_loading">Mengirim formulir...</string>
+    <string name="cd_ktp_preview">Pratinjau foto KTP yang dipilih</string>
+
+    <!-- Validasi Formulir Penyedia -->
+    <string name="error_gender_required">Pilih jenis kelamin terlebih dahulu.</string>
+    <string name="error_district_required">Pilih kecamatan terlebih dahulu.</string>
+    <string name="error_village_required">Desa / kelurahan wajib diisi.</string>
+    <string name="error_address_required">Alamat lengkap wajib diisi.</string>
+    <string name="error_ktp_required">Foto KTP asli wajib dipilih dari galeri.</string>
+    <string name="error_terms_required">Kamu harus menyetujui syarat dan ketentuan.</string>
+
+    <!-- Pendaftaran Terkirim / Menunggu Verifikasi (14) -->
+    <string name="provider_submitted_badge">Menunggu Verifikasi</string>
+    <string name="provider_submitted_title">Pendaftaran\nsedang diverifikasi</string>
+    <string name="provider_submitted_desc">Admin sedang memeriksa data dan KTP kamu. Layananmu baru tampil di katalog setelah disetujui.</string>
+    <string name="provider_submitted_meta">KTP tersimpan privat · %1$s</string>
+    <string name="provider_submitted_go_home">Ke Beranda</string>
+
+    <!-- Notifikasi (16, 17, 18) -->
+    <string name="notifications_title">Notifikasi</string>
+    <string name="notifications_section_latest">Terbaru</string>
+    <string name="notifications_unread_badge">%1$d belum dibaca</string>
+    <string name="notifications_sender_admin">Admin SiBantu</string>
+    <string name="notifications_sender_system">SiBantu</string>
+    <string name="notifications_label_official">Resmi</string>
+    <string name="notifications_view_message">Lihat pesan</string>
+    <string name="notifications_empty_title">Belum Ada Notifikasi</string>
+    <string name="notifications_empty_desc">Pemberitahuan pesanan, status verifikasi akun, dan info dari admin akan muncul di sini.</string>
+    <string name="notifications_guest_title">Yuk, masuk untuk lihat notifikasi</string>
+    <string name="notifications_guest_desc">Masuk atau daftar akun dulu agar kamu bisa menerima info pesanan, status verifikasi akun, dan pemberitahuan dari admin.</string>
+    <string name="notifications_detail_title">Detail Notifikasi</string>
+    <string name="notifications_detail_subtitle">Pemberitahuan Resmi</string>
+    <string name="notifications_approved_title_list">Akun Penyedia Jasamu Sudah Terverifikasi</string>
+    <string name="notifications_approved_title_detail">Akun Penyedia Jasamu Telah Terverifikasi</string>
+    <string name="notifications_badge_verified">Terverifikasi</string>
+    <string name="notifications_badge_rejected">Ditolak</string>
+    <string name="notifications_badge_pending">Menunggu</string>
+    <string name="notifications_table_status_label">Status Akun</string>
+    <string name="notifications_table_role_label">Peran Tersedia</string>
+    <string name="notifications_table_access_label">Akses Fitur</string>
+    <string name="notifications_table_reason_label">Alasan Penolakan</string>
+    <string name="notifications_table_next_label">Tindak Lanjut</string>
+    <string name="notifications_table_status_active">Aktif &amp; Terverifikasi</string>
+    <string name="notifications_table_role_provider">Penyedia Jasa</string>
+    <string name="notifications_table_role_seeker">Pencari Jasa</string>
+    <string name="notifications_table_access_provider">Layanan, Area &amp; Pesanan</string>
+    <string name="notifications_table_access_inactive">Dashboard penyedia tidak aktif</string>
+    <string name="notifications_table_status_rejected">Ditolak Admin</string>
+    <string name="notifications_table_status_pending">Menunggu Verifikasi</string>
+    <string name="notifications_table_status_unregistered">Belum Terdaftar</string>
+    <string name="notifications_table_next_resubmit">Perbaiki &amp; kirim ulang</string>
+    <string name="notifications_approved_closing">Silakan buka Dashboard Penyedia untuk mulai menambahkan layanan, mengatur area kerja, dan menerima pesanan dari pelanggan.</string>
+    <string name="notifications_revoked_closing">Status penyedia jasamu saat ini sedang tidak Disetujui di sistem. Dashboard Penyedia hanya tersedia jika status akun Disetujui oleh admin.</string>
+    <string name="notifications_rejected_closing">Silakan perbaiki data atau dokumen sesuai catatan admin, lalu kirim ulang formulir pendaftaran penyedia jasa.</string>
+    <string name="notifications_action_open_dashboard">Buka Dashboard Penyedia</string>
+    <string name="notifications_action_resubmit">Kirim Ulang Formulir</string>
+    <string name="notifications_verifying_status">Memeriksa status akun dari server...</string>
+    <string name="notifications_type_verification">Verifikasi Penyedia</string>
+    <string name="notifications_type_order">Pesanan</string>
+    <string name="notifications_type_payment">Pembayaran</string>
+    <string name="notifications_type_complaint">Pengaduan</string>
+    <string name="notifications_type_system">Info</string>
+
+    <!-- Profil Mode Penyedia (19) & Konfirmasi Beralih Akun (20) -->
+    <string name="provider_profile_mode_badge">Mode Penyedia</string>
+    <string name="provider_profile_group_account">Akun &amp; Usaha</string>
+    <string name="provider_profile_group_help">Bantuan &amp; Lainnya</string>
+    <string name="provider_profile_menu_business_info">Informasi Usaha</string>
+    <string name="provider_profile_menu_business_info_sub">Nama, kontak, domisili</string>
+    <string name="provider_profile_menu_service_area">Area Layanan</string>
+    <string name="provider_profile_menu_switch_user">Beralih ke Akun Pengguna</string>
+    <string name="provider_profile_menu_switch_user_sub">Masuk ke mode pencari jasa</string>
+    <string name="provider_profile_menu_complaints">Pengaduan &amp; Komplain</string>
+    <string name="provider_profile_menu_terms">Syarat &amp; Ketentuan</string>
+    <string name="provider_profile_menu_privacy">Kebijakan Privasi</string>
+    <string name="provider_profile_menu_about">Tentang SiBantu</string>
+    <string name="provider_profile_version_format">SiBantu v%1$s</string>
+
+    <string name="provider_switch_title">Beralih ke Akun Pengguna?</string>
+    <string name="provider_switch_desc">Anda akan masuk ke mode pengguna untuk mencari dan memesan layanan jasa.</string>
+    <string name="provider_switch_current_label">Saat ini</string>
+    <string name="provider_switch_current_role">Penyedia</string>
+    <string name="provider_switch_target_label">Tujuan</string>
+    <string name="provider_switch_target_role">Pengguna</string>
+    <string name="provider_switch_confirm">Beralih ke Akun Pengguna</string>
+    <string name="provider_switch_cancel">Batal</string>
+
+    <!-- Beralih ke Akun Penyedia di Profil Pencari -->
+    <string name="seeker_switch_menu_title">Beralih ke Akun Penyedia</string>
+    <string name="seeker_switch_menu_sub_approved">Masuk ke mode penyedia jasa</string>
+    <string name="seeker_switch_menu_sub_pending">Menunggu verifikasi admin</string>
+    <string name="seeker_switch_menu_sub_rejected">Pendaftaran ditolak</string>
+    <string name="seeker_switch_menu_register_title">Daftar sebagai Penyedia</string>
+    <string name="seeker_switch_menu_register_sub">Tawarkan jasamu ke pelanggan di Bengkalis</string>
+    <string name="seeker_switch_menu_checking_title">Memeriksa status penyedia…</string>
+    <string name="seeker_switch_menu_checking_sub">Mengambil status terbaru dari server</string>
+    <string name="seeker_switch_menu_error_title">Status penyedia belum termuat</string>
+    <string name="seeker_switch_menu_error_sub">Gagal terhubung ke server. Ketuk Coba Lagi.</string>
+    <string name="seeker_switch_menu_retry">Coba Lagi</string>
+    <string name="seeker_switch_pending_toast">Pendaftaran penyedia jasamu masih menunggu verifikasi admin.</string>
+    <string name="seeker_switch_cd_approved">Beralih ke Akun Penyedia, masuk ke mode penyedia jasa</string>
+    <string name="seeker_switch_cd_pending">Beralih ke Akun Penyedia tidak aktif, sedang menunggu verifikasi admin</string>
+    <string name="seeker_switch_cd_rejected">Pendaftaran penyedia ditolak, ketuk untuk melihat alasan dan kirim ulang formulir</string>
+    <string name="seeker_switch_cd_register">Daftar sebagai Penyedia jasa di SiBantu</string>
+    <string name="seeker_switch_cd_checking">Sedang memeriksa status penyedia dari server</string>
+    <string name="seeker_switch_cd_error">Gagal memuat status penyedia, ketuk Coba Lagi</string>
+    <string name="seeker_switch_sheet_title">Beralih ke Akun Penyedia?</string>
+    <string name="seeker_switch_sheet_desc">Anda akan masuk ke mode penyedia untuk mengelola jasa dan pesanan.</string>
+    <string name="seeker_switch_sheet_confirm">Beralih ke Akun Penyedia</string>
+    <string name="seeker_switch_sheet_verifying">Memeriksa status…</string>
+    <string name="seeker_switch_denied_pending">Tidak bisa beralih: status penyedia masih Menunggu Verifikasi admin.</string>
+    <string name="seeker_switch_denied_rejected">Tidak bisa beralih: pendaftaran penyedia ditolak admin.</string>
+    <string name="seeker_switch_denied_rejected_reason">Tidak bisa beralih (Ditolak): %1$s</string>
+    <string name="seeker_switch_denied_unregistered">Akun belum disetujui sebagai penyedia jasa.</string>
+    <string name="seeker_switch_denied_error">Gagal memverifikasi status ke server: %1$s</string>
+
+    <!-- Halaman Alasan Penolakan Penyedia -->
+    <string name="provider_rejection_header">Status Pendaftaran</string>
+    <string name="provider_rejection_badge">Pendaftaran Ditolak</string>
+    <string name="provider_rejection_title">Pendaftaran Penyedia Belum Disetujui</string>
+    <string name="provider_rejection_subtitle">Tim admin telah meninjau pengajuanmu dan menemukan beberapa hal yang perlu diperbaiki.</string>
+    <string name="provider_rejection_reason_label">Alasan Penolakan dari Admin</string>
+    <string name="provider_rejection_reason_fallback">Data atau dokumen pendaftaran belum memenuhi syarat verifikasi. Silakan periksa kembali dan kirim ulang formulir.</string>
+    <string name="provider_rejection_guide">Kamu dapat memperbaiki data atau mengunggah ulang dokumen KTP melalui tombol di bawah ini.</string>
+    <string name="provider_rejection_resubmit_btn">Kirim Ulang Formulir</string>
+    <string name="provider_rejection_status_changed_pending">Pengajuan ulangmu sudah masuk dan sedang Menunggu Verifikasi admin.</string>
+    <string name="provider_rejection_status_changed_approved">Selamat! Status penyediamu kini sudah Disetujui oleh admin.</string>
+
+    <!-- Placeholder halaman kosong Profil Penyedia -->
+    <string name="provider_placeholder_business_desc">Halaman Informasi Usaha sedang disiapkan untuk menampilkan dan mengelola data usaha penyedia.</string>
+    <string name="provider_placeholder_complaints_desc">Halaman Pengaduan &amp; Komplain sedang disiapkan untuk memantau laporan dan bantuan pesanan.</string>
+    <string name="provider_placeholder_terms_desc">Halaman Syarat &amp; Ketentuan SiBantu sedang disiapkan.</string>
+    <string name="provider_placeholder_privacy_desc">Halaman Kebijakan Privasi SiBantu sedang disiapkan.</string>
+
+    <!-- Pesan status & menu Profil pencari -->
+    <string name="profile_logout_success">Berhasil keluar. Kembali ke mode tamu.</string>
+    <string name="profile_logout_local_cleared">Sesi lokal dihapus. Info server: %1$s</string>
+    <string name="profile_status_toast_approved">Status terbaru: Disetujui</string>
+    <string name="profile_status_toast_pending">Status terbaru: Menunggu Verifikasi</string>
+    <string name="profile_status_toast_rejected">Status terbaru: Ditolak Admin</string>
+    <string name="profile_status_toast_unregistered">Status terbaru: Belum terdaftar sebagai penyedia</string>
+    <string name="profile_menu_edit_placeholder">Halaman Ubah Profil akan dikerjakan pada tahap berikutnya</string>
+    <string name="profile_menu_help_placeholder">Pusat Bantuan SiBantu</string>
+    <string name="profile_menu_terms_placeholder">Syarat dan Ketentuan SiBantu</string>
+
+    <!-- Alur Tambah & Kelola Layanan Penyedia (22, 23, 24, 25, 26) -->
+    <string name="service_select_cat_title">Pilih Kategori Jasa</string>
+    <string name="service_select_cat_step">1/2</string>
+    <string name="service_select_cat_subtitle">Pilih jenis layanan yang ingin kamu tawarkan kepada pelanggan di Bengkalis.</string>
+    <string name="service_select_cat_next">Lanjut Isi Detail Layanan</string>
+    <string name="service_select_cat_empty">Belum ada kategori jasa aktif yang tersedia.</string>
+
+    <string name="service_add_title">Tambah Layanan</string>
+    <string name="service_edit_title">Ubah Layanan</string>
+    <string name="service_selected_category_label">Kategori terpilih</string>
+    <string name="service_change_category">Ganti</string>
+    <string name="service_card_number">Layanan %1$d</string>
+    <string name="service_card_remove">Hapus</string>
+    <string name="service_card_saved_badge">Tersimpan</string>
+    <string name="service_label_name">Nama layanan</string>
+    <string name="service_label_description">Deskripsi</string>
+    <string name="service_label_price">Harga</string>
+    <string name="service_label_unit">Satuan harga</string>
+    <string name="service_currency_prefix">Rp</string>
+    <string name="service_add_another">Tambah layanan lain</string>
+    <string name="service_instant_catalog_note">Layanan langsung tampil di katalog setelah disimpan.</string>
+    <string name="service_save_button">Simpan</string>
+    <string name="service_save_changes_button">Simpan Perubahan</string>
+    <string name="service_saving_button">Menyimpan…</string>
+    <string name="service_error_name_min">Nama layanan minimal 3 karakter.</string>
+    <string name="service_error_desc_required">Deskripsi layanan wajib diisi.</string>
+    <string name="service_error_price_positive">Harga harus lebih besar dari 0.</string>
+    <string name="service_error_unit_required">Satuan harga wajib diisi.</string>
+    <string name="service_updated_toast">Layanan berhasil diperbarui.</string>
+
+    <string name="service_saved_title">Layanan berhasil\nditambahkan</string>
+    <string name="service_saved_subtitle">%1$d layananmu akan muncul di katalog dan bisa dipesan pencari.</string>
+    <string name="service_saved_summary_label">Ringkasan layanan</string>
+    <string name="service_saved_summary_badge">%1$s · %2$d Aktif</string>
+    <string name="service_saved_view_my_services">Lihat Layanan Saya</string>
+    <string name="service_saved_back_dashboard">Kembali ke Dashboard</string>
+
+    <string name="provider_dash_my_services_title">Layanan Saya (%1$d)</string>
+    <string name="provider_dash_see_all">Lihat semua</string>
+    <string name="provider_dash_add_service_outlined">Tambah Jasa</string>
+
+    <string name="my_services_title">Layanan Saya</string>
+    <string name="my_services_subtitle">Kelola layanan yang tampil di katalog pencari.</string>
+    <string name="my_services_active_badge">%1$d Aktif</string>
+    <string name="my_services_tab_all">Semua (%1$d)</string>
+    <string name="my_services_tab_active">Aktif (%1$d)</string>
+    <string name="my_services_tab_inactive">Nonaktif (%1$d)</string>
+    <string name="my_services_status_active">Aktif</string>
+    <string name="my_services_status_inactive">Nonaktif</string>
+    <string name="my_services_edit">Ubah</string>
+    <string name="my_services_add_new">Tambah Layanan Baru</string>
+    <string name="my_services_menu_deactivate">Nonaktifkan Layanan</string>
+    <string name="my_services_menu_activate">Aktifkan Layanan</string>
+    <string name="my_services_menu_edit">Ubah Layanan</string>
+    <string name="my_services_empty_all_title">Belum Ada Layanan</string>
+    <string name="my_services_empty_all_desc">Tambahkan jasa pertamamu supaya pelanggan di Bengkalis bisa menemukan dan memesannya.</string>
+    <string name="my_services_empty_active_title">Belum Ada Layanan Aktif</string>
+    <string name="my_services_empty_active_desc">Aktifkan layananmu agar tampil di katalog pencari jasa.</string>
+    <string name="my_services_empty_inactive_title">Tidak Ada Layanan Nonaktif</string>
+    <string name="my_services_empty_inactive_desc">Semua layananmu saat ini berstatus aktif dan tampil di katalog.</string>
+    <string name="my_services_toggled_active">Layanan diaktifkan kembali.</string>
+    <string name="my_services_toggled_inactive">Layanan dinonaktifkan.</string>
+    <string name="cd_service_more_options">Opsi layanan</string>
+    <string name="cd_add_service">Tambah layanan baru</string>
+
+    <!-- Status Ready Penyedia (API PUT /api/provider/availability) -->
+    <string name="provider_dash_ready_saving">Menyimpan…</string>
+    <string name="provider_dash_ready_saved_on">Status penyedia: Ready (tampil Ready di katalog pencari)</string>
+    <string name="provider_dash_ready_saved_off">Status penyedia: Belum Ready (tampil Not Ready di katalog pencari)</string>
+    <string name="provider_dash_ready_save_failed">Gagal memperbarui status Ready: %1$s</string>
+
+    <!-- Halaman Tentang SiBantu (33_tentang_sibantu.png) -->
+    <string name="about_title">Tentang SiBantu</string>
+    <string name="about_version_format">Versi %1$s</string>
+    <string name="about_subtitle">Platform Pencarian dan Layanan Jasa Lokal Bengkalis</string>
+    <string name="about_description">SiBantu adalah aplikasi mobile yang mempertemukan masyarakat Bengkalis, Riau dengan penyedia jasa lokal—seperti jasa rumah tangga, teknisi, jasa ketik, servis AC, dan perbaikan rumah—dalam satu platform digital yang terintegrasi.</string>
+    <string name="about_area_label">Wilayah Layanan</string>
+    <string name="about_area_value">Bengkalis, Riau</string>
+    <string name="about_area_badge_active">Aktif</string>
+
+    <string name="about_section_features">Fitur Utama</string>
+    <string name="about_badge_features_count">5 unggulan</string>
+    <string name="about_feature_1_title">Satu Aplikasi Dua Peran</string>
+    <string name="about_feature_1_desc">Satu akun dapat digunakan untuk mencari jasa maupun menawarkan jasa tanpa perlu mendaftar ulang.</string>
+    <string name="about_feature_2_title">Pencarian &amp; Filter Praktis</string>
+    <string name="about_feature_2_desc">Mendukung kata kunci, kategori jasa, harga, status Ready, serta pengurutan lokasi terdekat (GPS atau manual).</string>
+    <string name="about_feature_3_title">Pemesanan, Chat &amp; Pemantauan</string>
+    <string name="about_feature_3_desc">Ruang obrolan khusus pesanan serta pemantauan lokasi penyedia pada peta saat menuju lokasi pelanggan.</string>
+    <string name="about_feature_4_title">Escrow Simulasi &amp; Bukti Pekerjaan</string>
+    <string name="about_feature_4_desc">Pembayaran simulasi dengan dana ditahan hingga selesai serta kewajiban unggah foto bukti pekerjaan.</string>
+    <string name="about_feature_5_title">Verifikasi &amp; Jalur Komplain</string>
+    <string name="about_feature_5_desc">Verifikasi identitas privat oleh admin, dilengkapi penanganan komplain dengan masa tanggapan 3 × 24 jam.</string>
+
+    <string name="about_section_team">Tim Pengembang</string>
+    <string name="about_badge_team_count">3 anggota</string>
+    <string name="about_team_1_name">Khairunnisa Nayla Zulvita</string>
+    <string name="about_team_1_role">Programmer Backend (Laravel)</string>
+    <string name="about_team_1_nim">NIM 6304240008</string>
+    <string name="about_team_1_email">knayla497@gmail.com</string>
+    <string name="about_team_2_name">Rafida Susanti</string>
+    <string name="about_team_2_role">Programmer Frontend Mobile (Kotlin)</string>
+    <string name="about_team_2_nim">NIM 6304240002</string>
+    <string name="about_team_2_email">rafidasusanti3@gmail.com</string>
+    <string name="about_team_3_name">Dahlia Ayulestari</string>
+    <string name="about_team_3_role">Dokumentator</string>
+    <string name="about_team_3_nim">NIM 6304240021</string>
+    <string name="about_team_3_email">dahliaayulestari23@gmail.com</string>
+
+    <string name="about_section_social">Media Sosial</string>
+    <string name="about_social_instagram_label">Instagram</string>
+    <string name="about_social_instagram_handle">sibantu_official</string>
+    <string name="about_social_tiktok_label">TikTok</string>
+    <string name="about_social_tiktok_handle">sibantu_official</string>
+    <string name="about_social_instagram_url" translatable="false">https://www.instagram.com/sibantu_official</string>
+    <string name="about_social_tiktok_url" translatable="false">https://www.tiktok.com/@sibantu_official</string>
+    <string name="about_social_link_unavailable">Tautan resmi %1$s SiBantu belum tersedia.</string>
+    <string name="about_social_open_error">Tidak dapat membuka tautan %1$s. Pastikan browser atau aplikasi terkait tersedia di perangkat.</string>
+    <string name="about_footer_copyright">© 2026 Tim SiBantu — Bengkalis, Riau</string>
+
+    <string name="cd_about_brand_icon">Ikon rumah aplikasi SiBantu</string>
+    <string name="cd_about_area_icon">Ikon lokasi wilayah layanan</string>
+    <string name="cd_about_feature_icon">Ikon fitur %1$s</string>
+    <string name="cd_about_team_photo">Foto anggota tim %1$s</string>
+    <string name="cd_about_social_instagram">Buka Instagram SiBantu sibantu_official</string>
+    <string name="cd_about_social_tiktok">Buka TikTok SiBantu sibantu_official</string>
+</resources>

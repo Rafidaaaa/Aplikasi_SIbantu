@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootServiceSaved"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sibantu_background"
+    tools:context=".ui.provider.ServiceSavedSuccessActivity">
+
+    <!-- Konten tengah yang dapat di-scroll bila banyak layanan ditambahkan -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollSaved"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:paddingHorizontal="@dimen/page_margin"
+        android:paddingTop="18dp"
+        android:paddingBottom="16dp"
+        app:layout_constraintBottom_toTopOf="@id/layoutFooterButtons"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <!-- Merek kecil di bagian atas sesuai docs/desain/24_layanan_berhasil.png -->
+            <LinearLayout
+                android:id="@+id/layoutBrandHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingTop="8dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.SiBantu.Card"
+                    android:layout_width="34dp"
+                    android:layout_height="34dp"
+                    app:cardCornerRadius="10dp"
+                    app:cardElevation="2dp">
+
+                    <ImageView
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="@string/cd_logo_sibantu"
+                        android:src="@drawable/logo_sibantu" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:fontFamily="@font/plus_jakarta_sans_bold"
+                    android:text="@string/app_name"
+                    android:textColor="@color/sibantu_primary_deep"
+                    android:textSize="18sp" />
+            </LinearLayout>
+
+            <!-- Ikon centang hijau berlapis dengan titik aksen -->
+            <ImageView
+                android:layout_width="148dp"
+                android:layout_height="148dp"
+                android:layout_marginTop="40dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_service_saved_emblem" />
+
+            <!-- Judul besar -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/plus_jakarta_sans_extrabold"
+                android:gravity="center"
+                android:lineSpacingExtra="3dp"
+                android:text="@string/service_saved_title"
+                android:textColor="@color/sibantu_ink"
+                android:textSize="26sp" />
+
+            <!-- Subjudul jumlah layanan -->
+            <TextView
+                android:id="@+id/tvSavedSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/plus_jakarta_sans_regular"
+                android:gravity="center"
+                android:lineSpacingExtra="3.5dp"
+                android:paddingHorizontal="12dp"
+                android:textColor="@color/sibantu_text_secondary"
+                android:textSize="14sp"
+                tools:text="1 layananmu akan muncul di katalog dan bisa dipesan pencari." />
+
+            <!-- Kartu Ringkasan Layanan -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.SiBantu.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                app:cardCornerRadius="22dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="18dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/plus_jakarta_sans_medium"
+                            android:text="@string/service_saved_summary_label"
+                            android:textColor="@color/sibantu_text_secondary"
+                            android:textSize="13sp" />
+
+                        <TextView
+                            android:id="@+id/tvSummaryBadge"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/bg_badge_mint_pill"
+                            android:fontFamily="@font/plus_jakarta_sans_semibold"
+                            android:paddingHorizontal="10dp"
+                            android:paddingVertical="4dp"
+                            android:textColor="@color/sibantu_primary_deep"
+                            android:textSize="12sp"
+                            tools:text="Servis AC · 1 Aktif" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginVertical="14dp"
+                        android:background="@color/sibantu_divider_soft" />
+
+                    <LinearLayout
+                        android:id="@+id/containerSavedItems"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Dua tombol bawah: Lihat Layanan Saya & Kembali ke Dashboard -->
+    <LinearLayout
+        android:id="@+id/layoutFooterButtons"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/page_margin"
+        android:paddingTop="10dp"
+        android:paddingBottom="22dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnViewMyServices"
+            style="@style/Widget.SiBantu.Button.Primary"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="@string/service_saved_view_my_services"
+            android:textSize="15.5sp"
+            app:cornerRadius="999dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBackToDashboard"
+            style="@style/Widget.SiBantu.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/service_saved_back_dashboard"
+            android:textSize="15.5sp"
+            app:backgroundTint="@color/card_white"
+            app:cornerRadius="999dp"
+            app:strokeColor="@color/sibantu_primary"
+            app:strokeWidth="1.5dp" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

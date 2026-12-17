@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="top"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="16dp">
+
+        <FrameLayout
+            android:id="@+id/boxFeatureIcon"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:background="@drawable/bg_about_icon_mint">
+
+            <ImageView
+                android:id="@+id/ivFeatureIcon"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_gravity="center"
+                android:contentDescription="@string/about_section_features"
+                android:src="@drawable/ic_about_dual_role"
+                tools:src="@drawable/ic_about_dual_role" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvFeatureTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/plus_jakarta_sans_bold"
+                android:textColor="@color/sibantu_ink"
+                android:textSize="15sp"
+                tools:text="Satu Aplikasi Dua Peran" />
+
+            <TextView
+                android:id="@+id/tvFeatureDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/plus_jakarta_sans_regular"
+                android:lineSpacingExtra="3dp"
+                android:textColor="@color/sibantu_text_secondary"
+                android:textSize="13sp"
+                tools:text="Satu akun dapat digunakan untuk mencari jasa maupun menawarkan jasa tanpa perlu mendaftar ulang." />
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:id="@+id/dividerFeature"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/sibantu_divider_soft" />
+</LinearLayout>

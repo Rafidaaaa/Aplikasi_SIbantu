@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardTeamMember"
+    style="@style/Widget.SiBantu.AboutCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="16dp">
+
+        <!-- Foto anggota tim berbentuk bulat (centerCrop) dengan cincin warna sesuai peran -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardTeamAvatar"
+            android:layout_width="68dp"
+            android:layout_height="68dp"
+            app:cardBackgroundColor="@color/sibantu_mint"
+            app:cardCornerRadius="34dp"
+            app:cardElevation="0dp"
+            app:cardPreventCornerOverlap="false"
+            app:strokeColor="@color/sibantu_mint"
+            app:strokeWidth="2.5dp">
+
+            <ImageView
+                android:id="@+id/ivTeamPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/about_section_team"
+                android:scaleType="centerCrop"
+                tools:src="@drawable/img_tim_nayla" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvTeamName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/plus_jakarta_sans_bold"
+                android:textColor="@color/sibantu_ink"
+                android:textSize="16sp"
+                tools:text="Khairunnisa Nayla Zulvita" />
+
+            <TextView
+                android:id="@+id/tvTeamRole"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/bg_about_badge_mint"
+                android:fontFamily="@font/plus_jakarta_sans_semibold"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:textColor="@color/sibantu_primary_deep"
+                android:textSize="11.5sp"
+                tools:text="Programmer Backend (Laravel)" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/ivTeamNimIcon"
+                    android:layout_width="15dp"
+                    android:layout_height="15dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_about_nim"
+                    app:tint="@color/sibantu_primary_deep" />
+
+                <TextView
+                    android:id="@+id/tvTeamNim"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/plus_jakarta_sans_regular"
+                    android:maxLines="1"
+                    android:textColor="@color/sibantu_text_secondary"
+                    android:textSize="12.5sp"
+                    tools:text="NIM 6304240008" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/ivTeamEmailIcon"
+                    android:layout_width="15dp"
+                    android:layout_height="15dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_about_email"
+                    app:tint="@color/sibantu_primary_deep" />
+
+                <TextView
+                    android:id="@+id/tvTeamEmail"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/plus_jakarta_sans_regular"
+                    android:maxLines="1"
+                    android:textColor="@color/sibantu_text_secondary"
+                    android:textSize="12.5sp"
+                    tools:text="knayla497@gmail.com" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+
+    <!-- Titik dekorasi hijau kiri-atas -->
+    <path
+        android:fillColor="#0E8573"
+        android:pathData="M11.5,14.5m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+
+    <!-- Titik dekorasi oranye kanan-bawah -->
+    <path
+        android:fillColor="#F07F2D"
+        android:pathData="M45,42m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+
+    <!-- Balon chat belakang (oranye isi peach) -->
+    <path
+        android:fillColor="#FDE8D6"
+        android:pathData="M24,13 H42 C44.76,13 47,15.24 47,18 V27 C47,29.76 44.76,32 42,32 H40 L37,35.5 L35.5,32 H24 C21.24,32 19,29.76 19,27 V18 C19,15.24 21.24,13 24,13 Z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#F07F2D"
+        android:strokeLineJoin="round" />
+
+    <!-- 3 titik di balon belakang -->
+    <path
+        android:fillColor="#F07F2D"
+        android:pathData="M31,21m-1.3,0a1.3,1.3 0,1 1,2.6 0a1.3,1.3 0,1 1,-2.6 0" />
+    <path
+        android:fillColor="#F07F2D"
+        android:pathData="M36,21m-1.3,0a1.3,1.3 0,1 1,2.6 0a1.3,1.3 0,1 1,-2.6 0" />
+    <path
+        android:fillColor="#F07F2D"
+        android:pathData="M41,21m-1.3,0a1.3,1.3 0,1 1,2.6 0a1.3,1.3 0,1 1,-2.6 0" />
+
+    <!-- Balon chat depan (hijau isi putih) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14,22 H32 C34.76,22 37,24.24 37,27 V34 C37,36.76 34.76,39 32,39 H19 L14,43.5 L14,39 C11.24,39 9,36.76 9,34 V27 C9,24.24 11.24,22 14,22 Z"
+        android:strokeWidth="2.4"
+        android:strokeColor="#0E8573"
+        android:strokeLineJoin="round" />
+
+    <!-- 2 garis isi pesan di balon depan -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M16,28.5 H30 M16,33 H25"
+        android:strokeWidth="2.2"
+        android:strokeColor="#0E8573"
+        android:strokeLineCap="round" />
+</vector>

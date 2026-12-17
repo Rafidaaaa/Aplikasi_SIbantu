@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Skala Jarak Kelipatan 4dp (desain.md) -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_base">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+
+    <!-- Dimensi Komponen -->
+    <dimen name="page_margin">16dp</dimen>
+    <dimen name="touch_target_min">48dp</dimen>
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="input_height">52dp</dimen>
+    <dimen name="icon_size">24dp</dimen>
+
+    <!-- Sudut Membulat (Shapes) -->
+    <dimen name="radius_sm">4dp</dimen>
+    <dimen name="radius_default">12dp</dimen>
+    <dimen name="radius_chip">14dp</dimen>
+    <dimen name="radius_input">16dp</dimen>
+    <dimen name="radius_card">24dp</dimen>
+    <dimen name="radius_sheet">28dp</dimen>
+    <dimen name="radius_header">32dp</dimen>
+    <dimen name="radius_pill">999dp</dimen>
+
+    <!-- Indikator Onboarding -->
+    <dimen name="indicator_active_width">24dp</dimen>
+    <dimen name="indicator_inactive_size">9dp</dimen>
+</resources>

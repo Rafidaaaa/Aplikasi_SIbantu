@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="144dp"
+    android:height="96dp"
+    android:viewportWidth="144"
+    android:viewportHeight="96">
+    <!-- Ombak hijau tua lembut di pojok kiri-bawah Login sesuai 09_login.png -->
+    <path
+        android:fillColor="@color/sibantu_primary"
+        android:pathData="M0,12 C18,6 32,20 46,44 C58,64 78,56 96,72 C108,82 120,90 132,96 L0,96 Z" />
+</vector>

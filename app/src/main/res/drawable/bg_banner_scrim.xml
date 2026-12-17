@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- Scrim gelap kehijauan dari kiri ke kanan agar teks banner putih selalu terbaca jelas -->
+    <gradient
+        android:angle="0"
+        android:centerColor="#A8123F45"
+        android:endColor="#33123F45"
+        android:startColor="#E0123F45"
+        android:type="linear" />
+</shape>

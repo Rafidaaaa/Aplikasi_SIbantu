@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootNotification"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sibantu_background"
+    tools:context=".ui.notification.NotificationActivity">
+
+    <!-- Header hijau melengkung bawah sesuai desain 16 & 17 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layoutNotificationHeader"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_home_header"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- Siluet garis rumah halus di sisi kiri header (sesuai 16 & 17) -->
+        <ImageView
+            android:layout_width="136dp"
+            android:layout_height="88dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/bg_profile_header_house"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Dekorasi lingkaran lembut dan cincin tipis di sisi kanan header (sesuai 16 & 17) -->
+        <ImageView
+            android:layout_width="156dp"
+            android:layout_height="0dp"
+            android:importantForAccessibility="no"
+            android:scaleType="fitXY"
+            android:src="@drawable/bg_orders_header_decor"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <LinearLayout
+            android:id="@+id/headerContent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/page_margin"
+            android:paddingTop="14dp"
+            android:paddingBottom="22dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <!-- Tombol kembali bulat transparan -->
+            <FrameLayout
+                android:id="@+id/btnBack"
+                android:layout_width="@dimen/touch_target_min"
+                android:layout_height="@dimen/touch_target_min"
+                android:clickable="true"
+                android:contentDescription="@string/cd_back"
+                android:focusable="true">
+
+                <FrameLayout
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_icon_translucent_circle">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_gravity="center"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_arrow_back"
+                        app:tint="@color/sibantu_on_primary" />
+                </FrameLayout>
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tvNotificationTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:fontFamily="@font/plus_jakarta_sans_bold"
+                android:text="@string/notifications_title"
+                android:textColor="@color/sibantu_on_primary"
+                android:textSize="22sp" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Area konten utama yang mendukung tarik-untuk-segarkan -->
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefreshNotifications"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layoutNotificationHeader">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!-- 17: Daftar Notifikasi (Terbaru + badge N belum dibaca + RecyclerView) -->
+            <LinearLayout
+                android:id="@+id/layoutNotificationList"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="@dimen/page_margin"
+                    android:paddingTop="20dp"
+                    android:paddingBottom="12dp">
+
+                    <TextView
+                        android:id="@+id/tvSectionLatest"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/plus_jakarta_sans_bold"
+                        android:text="@string/notifications_section_latest"
+                        android:textColor="@color/sibantu_ink"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/tvUnreadBadge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_badge_mint_pill"
+                        android:fontFamily="@font/plus_jakarta_sans_semibold"
+                        android:paddingHorizontal="12dp"
+                        android:paddingVertical="5dp"
+                        android:textColor="@color/sibantu_primary"
+                        android:textSize="12sp"
+                        android:visibility="gone"
+                        tools:text="1 belum dibaca"
+                        tools:visibility="visible" />
+                </LinearLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvNotifications"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:clipToPadding="false"
+                    android:paddingHorizontal="@dimen/page_margin"
+                    android:paddingTop="2dp"
+                    android:paddingBottom="24dp"
+                    tools:itemCount="2"
+                    tools:listitem="@layout/item_notification" />
+            </LinearLayout>
+
+            <!-- Loading awal -->
+            <ProgressBar
+                android:id="@+id/progressNotifications"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:indeterminateTint="@color/sibantu_primary"
+                android:visibility="gone" />
+
+            <!-- 16: Keadaan Kosong (ilustrasi lonceng, Belum Ada Notifikasi, teks penjelasan) -->
+            <androidx.core.widget.NestedScrollView
+                android:id="@+id/layoutEmptyNotification"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:fillViewport="true"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="36dp"
+                    android:paddingBottom="48dp">
+
+                    <FrameLayout
+                        android:layout_width="156dp"
+                        android:layout_height="156dp">
+
+                        <View
+                            android:layout_width="156dp"
+                            android:layout_height="156dp"
+                            android:background="@drawable/bg_empty_halo_outer" />
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="114dp"
+                            android:layout_height="114dp"
+                            android:layout_gravity="center"
+                            app:cardBackgroundColor="@color/sibantu_mint"
+                            app:cardCornerRadius="57dp"
+                            app:cardElevation="2dp"
+                            app:strokeWidth="0dp">
+
+                            <ImageView
+                                android:layout_width="76dp"
+                                android:layout_height="76dp"
+                                android:layout_gravity="center"
+                                android:importantForAccessibility="no"
+                                android:src="@drawable/ic_empty_notifications" />
+                        </com.google.android.material.card.MaterialCardView>
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        android:fontFamily="@font/plus_jakarta_sans_bold"
+                        android:gravity="center"
+                        android:text="@string/notifications_empty_title"
+                        android:textColor="@color/sibantu_ink"
+                        android:textSize="18.5sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:fontFamily="@font/plus_jakarta_sans_regular"
+                        android:gravity="center"
+                        android:lineSpacingExtra="4dp"
+                        android:text="@string/notifications_empty_desc"
+                        android:textColor="@color/sibantu_text_secondary"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+
+            <!-- Keadaan Error API -->
+            <androidx.core.widget.NestedScrollView
+                android:id="@+id/layoutErrorNotification"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:fillViewport="true"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="28dp">
+
+                    <TextView
+                        android:id="@+id/tvNotificationError"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_input_soft_error"
+                        android:fontFamily="@font/plus_jakarta_sans_medium"
+                        android:gravity="center"
+                        android:padding="14dp"
+                        android:textColor="@color/sibantu_error"
+                        android:textSize="13sp" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnRetryNotifications"
+                        style="@style/Widget.SiBantu.Button.Primary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="46dp"
+                        android:layout_marginTop="14dp"
+                        android:paddingHorizontal="28dp"
+                        android:text="@string/catalog_retry"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+        </FrameLayout>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+    <!-- Keadaan Tamu: Ajakan masuk dengan tombol Masuk Sekarang -->
+    <LinearLayout
+        android:id="@+id/layoutGuestNotification"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingHorizontal="28dp"
+        android:paddingBottom="32dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layoutNotificationHeader">
+
+        <FrameLayout
+            android:layout_width="136dp"
+            android:layout_height="136dp">
+
+            <View
+                android:layout_width="136dp"
+                android:layout_height="136dp"
+                android:background="@drawable/bg_empty_halo_outer" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_gravity="center"
+                app:cardBackgroundColor="@color/sibantu_mint"
+                app:cardCornerRadius="50dp"
+                app:cardElevation="3dp"
+                app:strokeWidth="0dp">
+
+                <ImageView
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_empty_profile_lock" />
+            </com.google.android.material.card.MaterialCardView>
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:fontFamily="@font/plus_jakarta_sans_bold"
+            android:gravity="center"
+            android:text="@string/notifications_guest_title"
+            android:textColor="@color/sibantu_ink"
+            android:textSize="18.5sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:fontFamily="@font/plus_jakarta_sans_regular"
+            android:gravity="center"
+            android:lineSpacingExtra="3.5dp"
+            android:text="@string/notifications_guest_desc"
+            android:textColor="@color/sibantu_text_secondary"
+            android:textSize="13.5sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLoginNow"
+            style="@style/Widget.SiBantu.Button.Primary"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginTop="26dp"
+            android:text="@string/action_login_now"
+            app:icon="@drawable/ic_login"
+            app:iconGravity="textStart"
+            app:iconPadding="8dp"
+            app:iconSize="20dp"
+            app:iconTint="@color/sibantu_on_primary" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/sibantu_text_secondary"
+        android:pathData="M18,17H6v-2h12v2zM18,13H6v-2h12v2zM18,9H6V7h12v2zM3,22l1.5,-1.5L6,22l1.5,-1.5L9,22l1.5,-1.5L12,22l1.5,-1.5L15,22l1.5,-1.5L18,22l1.5,-1.5L21,22V2l-1.5,1.5L18,2l-1.5,1.5L15,2l-1.5,1.5L12,2l-1.5,1.5L9,2 7.5,3.5 6,2 4.5,3.5 3,2v20zM5,4.91L5.91,5.82 6.82,4.91 7.73,5.82 8.64,4.91 9.55,5.82 10.45,4.91 11.36,5.82 12.27,4.91 13.18,5.82 14.09,4.91 15,5.82 15.91,4.91 16.82,5.82 17.73,4.91 19,6.18v11.64l-1.27,1.27 -0.91,-0.91 -0.91,0.91 -0.91,-0.91 -0.91,0.91 -0.91,-0.91 -0.91,0.91 -0.91,-0.91 -0.91,0.91 -0.91,-0.91 -0.91,0.91 -0.91,-0.91 -0.91,0.91 -0.91,-0.91L5,17.82V4.91z" />
+</vector>

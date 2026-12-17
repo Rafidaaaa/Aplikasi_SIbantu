@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="148dp"
+    android:viewportWidth="160"
+    android:viewportHeight="148">
+    <!-- Lingkaran lembut transparan + titik oranye di kanan-atas Registrasi (10_registrasi.png) -->
+    <path
+        android:fillColor="#1AFFFFFF"
+        android:pathData="M120,28m-106,0a106,106 0,1 1,212 0a106,106 0,1 1,-212 0" />
+    <path
+        android:fillColor="@color/sibantu_accent"
+        android:pathData="M118,116m-5.5,0a5.5,5.5 0,1 1,11 0a5.5,5.5 0,1 1,-11 0" />
+</vector>

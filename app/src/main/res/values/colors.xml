@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna Utama & Merek SiBantu (Figma 01-04 & desain.md) -->
+    <color name="sibantu_primary">#0E8573</color>
+    <color name="sibantu_on_primary">#FFFFFF</color>
+    <color name="sibantu_teal_bright">#2BB59E</color>
+    <color name="sibantu_teal_gradient_start">#17A590</color>
+    <color name="sibantu_primary_deep">#123F45</color>
+    <color name="sibantu_ink">#14262E</color>
+
+    <!-- Warna Aksen Oranye Hangat -->
+    <color name="sibantu_accent">#F07F2D</color>
+    <color name="sibantu_accent_soft">#FDE8D6</color>
+    <color name="sibantu_accent_text">#B24A1A</color>
+
+    <!-- Warna Mint & Kategori -->
+    <color name="sibantu_mint">#D9F4EE</color>
+    <color name="sibantu_mint_soft">#E5F8F4</color>
+    <color name="sibantu_mint_pill">#E0F5F0</color>
+    <color name="sibantu_mint_contour">#B5DAD4</color>
+    <color name="sibantu_sky">#DCEBFA</color>
+    <color name="sibantu_sun">#FFF0C7</color>
+    <color name="sibantu_sun_icon">#8A6100</color>
+
+    <!-- Latar, Permukaan, & Garis -->
+    <color name="sibantu_background">#F4FAF8</color>
+    <color name="sibantu_onboarding_background">#FFFFFF</color>
+    <color name="sibantu_surface">#FFFFFF</color>
+    <color name="sibantu_on_surface">#14262E</color>
+    <color name="sibantu_border">#D5E8E3</color>
+    <color name="sibantu_divider_soft">#EEF4F2</color>
+    <color name="sibantu_mint_ring">#8ED8CB</color>
+    <color name="sibantu_error_border">#F3D1CE</color>
+    <color name="sibantu_text_secondary">#5A7077</color>
+    <color name="sibantu_disabled">#C9D2CF</color>
+
+    <!-- Rating & Status -->
+    <color name="sibantu_rating">#F5B301</color>
+    <color name="sibantu_success">#1B7A51</color>
+    <color name="sibantu_success_soft">#DDF3E8</color>
+    <color name="sibantu_error">#CC2A1E</color>
+    <color name="sibantu_error_soft">#FCE8E6</color>
+    <color name="sibantu_info">#2563A8</color>
+    <color name="sibantu_info_soft">#E3EEF9</color>
+    <color name="sibantu_neutral_soft">#ECEFEE</color>
+
+    <!-- Halaman Tentang SiBantu (33_tentang_sibantu.png) -->
+    <color name="card_white">#FFFFFF</color>
+    <color name="about_logo_bg_start">#DFF3EC</color>
+    <color name="about_logo_bg_end">#FAEFE3</color>
+    <color name="about_logo_border">#E2EFEA</color>
+    <color name="about_card_border">#E1EFEA</color>
+    <color name="about_social_instagram_border">#FBD9C0</color>
+    <color name="about_social_tiktok_border">#C2E0DC</color>
+
+    <!-- Transparansi Putih untuk Splash Screen -->
+    <color name="sibantu_white_86">#DBFFFFFF</color>
+    <color name="sibantu_white_84">#D6FFFFFF</color>
+    <color name="sibantu_white_36">#5CFFFFFF</color>
+    <color name="sibantu_white_22">#38FFFFFF</color>
+    <color name="sibantu_white_11">#1CFFFFFF</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

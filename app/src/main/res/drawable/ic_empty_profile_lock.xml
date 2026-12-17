@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+
+    <!-- Kepala pengguna outlined hijau -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,18m-6.5,0a6.5,6.5 0,1 1,13 0a6.5,6.5 0,1 1,-13 0"
+        android:strokeWidth="2.6"
+        android:strokeColor="#0E8573" />
+
+    <!-- Bahu pengguna outlined hijau -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M11,39 C11,32.5 16.5,28.5 24,28.5 C27.2,28.5 30,29.3 32.2,30.7"
+        android:strokeWidth="2.6"
+        android:strokeColor="#0E8573"
+        android:strokeLineCap="round" />
+
+    <!-- Lencana bulat oranye dengan isi peach -->
+    <path
+        android:fillColor="#FDE8D6"
+        android:pathData="M39,38m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0"
+        android:strokeWidth="2.2"
+        android:strokeColor="#F07F2D" />
+
+    <!-- Lengkungan gembok -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36.3,36.5 V34.8 C36.3,33.3 37.5,32.1 39,32.1 C40.5,32.1 41.7,33.3 41.7,34.8 V36.5"
+        android:strokeWidth="1.9"
+        android:strokeColor="#F07F2D"
+        android:strokeLineCap="round" />
+
+    <!-- Badan gembok oranye -->
+    <path
+        android:fillColor="#F07F2D"
+        android:pathData="M35.4,36.5 H42.6 C43.4,36.5 44,37.1 44,37.9 V42.2 C44,43 43.4,43.6 42.6,43.6 H35.4 C34.6,43.6 34,43 34,42.2 V37.9 C34,37.1 34.6,36.5 35.4,36.5 Z" />
+
+    <!-- Lubang kunci putih kecil -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39,39.8m-1.1,0a1.1,1.1 0,1 1,2.2 0a1.1,1.1 0,1 1,-2.2 0" />
+</vector>

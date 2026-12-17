@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Ikon perisai penuh dengan centang putih di tengah (sesuai 17 & 18) -->
+    <path
+        android:fillColor="@color/sibantu_primary_deep"
+        android:pathData="M12,2.5 L4.5,5.6 V11.4 C4.5,16.1 7.7,20.3 12,21.8 C16.3,20.3 19.5,16.1 19.5,11.4 V5.6 L12,2.5 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M8.8,12.1 L11.1,14.4 L15.5,9.7"
+        android:strokeWidth="2.1"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

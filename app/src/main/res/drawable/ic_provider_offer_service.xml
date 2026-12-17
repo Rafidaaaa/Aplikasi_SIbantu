@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+    <!-- Atap rumah teal + titik oranye + ikon tas kerja sesuai 15_beranda_penyedia.png -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M9,25.5L28,11.5L47,25.5"
+        android:strokeWidth="3.2"
+        android:strokeColor="@color/sibantu_primary"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="@color/sibantu_accent"
+        android:pathData="M40.5,14.5m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M17.5,25.5H38.5C40.16,25.5 41.5,26.84 41.5,28.5V40C41.5,41.66 40.16,43 38.5,43H17.5C15.84,43 14.5,41.66 14.5,40V28.5C14.5,26.84 15.84,25.5 17.5,25.5Z"
+        android:strokeWidth="2.4"
+        android:strokeColor="@color/sibantu_primary_deep" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,31V29.5C24,28.67 24.67,28 25.5,28H30.5C31.33,28 32,28.67 32,29.5V31"
+        android:strokeWidth="2.2"
+        android:strokeColor="@color/sibantu_accent"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FDE8D6"
+        android:pathData="M21.5,31H34.5C35.33,31 36,31.67 36,32.5V38C36,38.83 35.33,39.5 34.5,39.5H21.5C20.67,39.5 20,38.83 20,38V32.5C20,31.67 20.67,31 21.5,31Z"
+        android:strokeWidth="2.2"
+        android:strokeColor="@color/sibantu_accent" />
+    <path
+        android:fillColor="@color/sibantu_accent"
+        android:pathData="M26.5,34.5H29.5V36.2H26.5Z" />
+</vector>

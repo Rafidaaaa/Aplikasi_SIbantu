@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="168dp"
+    android:viewportWidth="180"
+    android:viewportHeight="168">
+
+    <!-- Isi lengkungan mint lembut di kiri-atas sesuai U02-U04 -->
+    <path
+        android:fillColor="@color/sibantu_mint_soft"
+        android:pathData="M0,0 L146,0 C119,72 43,84 0,138 Z" />
+
+    <!-- Garis kontur tipis di luar lengkungan kiri-atas -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M165,0 C136,85 49,102 0,155"
+        android:strokeWidth="1.5"
+        android:strokeColor="@color/sibantu_mint_contour"
+        android:strokeLineCap="round" />
+</vector>

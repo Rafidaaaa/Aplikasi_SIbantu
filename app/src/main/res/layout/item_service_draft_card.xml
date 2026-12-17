@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.SiBantu.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <!-- Header kartu: Layanan 1 + badge Tersimpan / tombol Hapus -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvCardHeader"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="@font/plus_jakarta_sans_bold"
+                android:textColor="@color/sibantu_ink"
+                android:textSize="17sp"
+                tools:text="Layanan 1" />
+
+            <TextView
+                android:id="@+id/tvSavedBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_ready"
+                android:fontFamily="@font/plus_jakarta_sans_semibold"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:text="@string/service_card_saved_badge"
+                android:textColor="@color/sibantu_success"
+                android:textSize="11.5sp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/btnRemoveCard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:focusable="true"
+                android:fontFamily="@font/plus_jakarta_sans_semibold"
+                android:gravity="center"
+                android:minHeight="36dp"
+                android:paddingHorizontal="8dp"
+                android:text="@string/service_card_remove"
+                android:textColor="@color/sibantu_error"
+                android:textSize="13sp"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- Nama layanan -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="@font/plus_jakarta_sans_medium"
+            android:text="@string/service_label_name"
+            android:textColor="@color/sibantu_text_secondary"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/etServiceName"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_field_outlined"
+            android:fontFamily="@font/plus_jakarta_sans_regular"
+            android:imeOptions="actionNext"
+            android:importantForAutofill="no"
+            android:inputType="textCapSentences"
+            android:maxLength="150"
+            android:paddingHorizontal="14dp"
+            android:singleLine="true"
+            android:textColor="@color/sibantu_ink"
+            android:textColorHint="@color/sibantu_text_secondary"
+            android:textSize="14.5sp"
+            tools:hint="Contoh: Cuci AC 1 PK" />
+
+        <TextView
+            android:id="@+id/tvNameError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/plus_jakarta_sans_medium"
+            android:textColor="@color/sibantu_error"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <!-- Deskripsi -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="@font/plus_jakarta_sans_medium"
+            android:text="@string/service_label_description"
+            android:textColor="@color/sibantu_text_secondary"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/etServiceDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_field_outlined"
+            android:fontFamily="@font/plus_jakarta_sans_regular"
+            android:gravity="top|start"
+            android:importantForAutofill="no"
+            android:inputType="textCapSentences|textMultiLine"
+            android:lineSpacingExtra="3dp"
+            android:minHeight="104dp"
+            android:minLines="3"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="12dp"
+            android:textColor="@color/sibantu_ink"
+            android:textColorHint="@color/sibantu_text_secondary"
+            android:textSize="14.5sp"
+            tools:hint="Contoh: Pembersihan unit indoor, outdoor, filter udara, dan cek saluran pembuangan" />
+
+        <TextView
+            android:id="@+id/tvDescError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/plus_jakarta_sans_medium"
+            android:textColor="@color/sibantu_error"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <!-- Baris 2 kolom: Harga (Rp + ribuan otomatis) & Satuan harga -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <!-- Kolom Harga -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="10dp"
+                android:layout_weight="1.15"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/plus_jakarta_sans_medium"
+                    android:text="@string/service_label_price"
+                    android:textColor="@color/sibantu_text_secondary"
+                    android:textSize="13sp" />
+
+                <LinearLayout
+                    android:id="@+id/boxServicePrice"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="6dp"
+                    android:background="@drawable/bg_field_outlined"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="14dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/plus_jakarta_sans_semibold"
+                        android:text="@string/service_currency_prefix"
+                        android:textColor="@color/sibantu_text_secondary"
+                        android:textSize="14.5sp" />
+
+                    <EditText
+                        android:id="@+id/etServicePrice"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:background="@null"
+                        android:digits="0123456789."
+                        android:fontFamily="@font/plus_jakarta_sans_medium"
+                        android:fontFeatureSettings="tnum"
+                        android:imeOptions="actionNext"
+                        android:importantForAutofill="no"
+                        android:inputType="number"
+                        android:maxLength="14"
+                        android:singleLine="true"
+                        android:textColor="@color/sibantu_ink"
+                        android:textColorHint="@color/sibantu_text_secondary"
+                        android:textSize="14.5sp"
+                        tools:hint="75.000" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvPriceError"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="@font/plus_jakarta_sans_medium"
+                    android:textColor="@color/sibantu_error"
+                    android:textSize="12sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- Kolom Satuan harga -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/plus_jakarta_sans_medium"
+                    android:text="@string/service_label_unit"
+                    android:textColor="@color/sibantu_text_secondary"
+                    android:textSize="13sp" />
+
+                <EditText
+                    android:id="@+id/etServiceUnit"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="6dp"
+                    android:background="@drawable/bg_field_outlined"
+                    android:fontFamily="@font/plus_jakarta_sans_regular"
+                    android:imeOptions="actionDone"
+                    android:importantForAutofill="no"
+                    android:inputType="text"
+                    android:maxLength="50"
+                    android:paddingHorizontal="14dp"
+                    android:singleLine="true"
+                    android:textColor="@color/sibantu_ink"
+                    android:textColorHint="@color/sibantu_text_secondary"
+                    android:textSize="14.5sp"
+                    tools:hint="unit" />
+
+                <TextView
+                    android:id="@+id/tvUnitError"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="@font/plus_jakarta_sans_medium"
+                    android:textColor="@color/sibantu_error"
+                    android:textSize="12sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

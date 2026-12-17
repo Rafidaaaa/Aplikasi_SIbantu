@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ (API 31+): samakan warna splash bawaan sistem & sembunyikan ikon launcher default -->
+    <style name="Theme.Aplikasi_SIbantu.Splash" parent="Theme.Aplikasi_SIbantu">
+        <item name="android:windowBackground">@drawable/bg_splash_gradient</item>
+        <item name="android:windowSplashScreenBackground">@color/sibantu_primary</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_empty</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>

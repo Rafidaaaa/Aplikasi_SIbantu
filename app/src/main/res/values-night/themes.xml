@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mengunci tampilan tetap Light Mode sesuai desain Figma SiBantu -->
+    <style name="Theme.Aplikasi_SIbantu" parent="Base.Theme.Aplikasi_SIbantu" />
+</resources>

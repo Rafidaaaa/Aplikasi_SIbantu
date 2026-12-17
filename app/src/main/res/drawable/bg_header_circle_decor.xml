@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="120dp"
+    android:viewportWidth="140"
+    android:viewportHeight="120">
+    <!-- Lingkaran lembut transparan di kanan-atas header -->
+    <path
+        android:fillColor="#1AFFFFFF"
+        android:pathData="M104,24m-96,0a96,96 0,1 1,192 0a96,96 0,1 1,-192 0" />
+</vector>

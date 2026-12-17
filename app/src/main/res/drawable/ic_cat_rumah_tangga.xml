@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Jasa Rumah Tangga (rumah outlined dengan pintu tengah) sesuai docs/desain/22_pilih_kategori.png (#2563A8) -->
+    <path
+        android:fillColor="@color/sibantu_info"
+        android:fillType="evenOdd"
+        android:pathData="M4,21V9L12,3L20,9V21H13V15H11V21H4ZM6,19H9V13H15V19H18V10L12,5.5L6,10V19Z" />
+</vector>

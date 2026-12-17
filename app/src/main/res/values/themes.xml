@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema Utama SiBantu (Light Mode tetap, tanpa Dynamic Color) -->
+    <style name="Base.Theme.Aplikasi_SIbantu" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/sibantu_primary</item>
+        <item name="colorOnPrimary">@color/sibantu_on_primary</item>
+        <item name="colorPrimaryContainer">@color/sibantu_mint</item>
+        <item name="colorOnPrimaryContainer">@color/sibantu_primary_deep</item>
+
+        <item name="colorSecondary">@color/sibantu_accent</item>
+        <item name="colorOnSecondary">@color/sibantu_ink</item>
+        <item name="colorSecondaryContainer">@color/sibantu_accent_soft</item>
+        <item name="colorOnSecondaryContainer">@color/sibantu_accent_text</item>
+
+        <item name="colorTertiary">@color/sibantu_info</item>
+        <item name="colorOnTertiary">@color/sibantu_on_primary</item>
+        <item name="colorTertiaryContainer">@color/sibantu_info_soft</item>
+        <item name="colorOnTertiaryContainer">@color/sibantu_info</item>
+
+        <item name="android:colorBackground">@color/sibantu_background</item>
+        <item name="colorSurface">@color/card_white</item>
+        <item name="colorSurfaceContainerLowest">@color/card_white</item>
+        <item name="colorSurfaceContainerLow">@color/card_white</item>
+        <item name="colorSurfaceContainer">@color/card_white</item>
+        <item name="colorSurfaceContainerHigh">@color/card_white</item>
+        <item name="colorSurfaceContainerHighest">@color/card_white</item>
+        <item name="colorOnSurface">@color/sibantu_on_surface</item>
+        <item name="colorSurfaceVariant">@color/sibantu_neutral_soft</item>
+        <item name="colorOnSurfaceVariant">@color/sibantu_text_secondary</item>
+        <item name="colorOutline">@color/sibantu_border</item>
+
+        <!-- Matikan Material 3 elevation tonal tint & force-dark sistem agar semua kartu/dialog tetap #FFFFFF solid -->
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="elevationOverlayColor">@android:color/transparent</item>
+        <item name="elevationOverlayAccentColor">@android:color/transparent</item>
+        <item name="android:popupBackground">@color/card_white</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+
+        <item name="colorError">@color/sibantu_error</item>
+        <item name="colorOnError">@color/sibantu_on_primary</item>
+        <item name="colorErrorContainer">@color/sibantu_error_soft</item>
+        <item name="colorOnErrorContainer">@color/sibantu_error</item>
+
+        <item name="android:fontFamily">@font/plus_jakarta_sans_regular</item>
+        <item name="fontFamily">@font/plus_jakarta_sans_regular</item>
+        <item name="android:windowBackground">@color/sibantu_background</item>
+    </style>
+
+    <style name="Theme.Aplikasi_SIbantu" parent="Base.Theme.Aplikasi_SIbantu" />
+
+    <!-- Tema khusus Splash agar langsung tampil gradasi hijau tanpa kedip putih -->
+    <style name="Theme.Aplikasi_SIbantu.Splash" parent="Theme.Aplikasi_SIbantu">
+        <item name="android:windowBackground">@drawable/bg_splash_gradient</item>
+    </style>
+
+    <!-- Gaya Tombol Utama SiBantu (Pil penuh 52dp, hijau #0E8573) -->
+    <style name="Widget.SiBantu.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/sibantu_on_primary</item>
+        <item name="backgroundTint">@color/sibantu_primary</item>
+        <item name="cornerRadius">@dimen/radius_pill</item>
+        <item name="elevation">6dp</item>
+    </style>
+
+    <!-- Gaya Tombol Outlined SiBantu -->
+    <style name="Widget.SiBantu.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/sibantu_primary</item>
+        <item name="strokeColor">@color/sibantu_primary</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="cornerRadius">@dimen/radius_pill</item>
+    </style>
+
+    <!-- Gaya Tombol Putih Bergaris Tipis (mis. Daftar Akun Baru di 08_profil.png) -->
+    <style name="Widget.SiBantu.Button.WhiteOutlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans_semibold</item>
+        <item name="fontFamily">@font/plus_jakarta_sans_semibold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/sibantu_ink</item>
+        <item name="backgroundTint">@color/card_white</item>
+        <item name="strokeColor">@color/sibantu_border</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">@dimen/radius_pill</item>
+    </style>
+
+    <!-- Overlay global kartu putih solid (#FFFFFF): mematikan tonal tint/elevation overlay Material 3 -->
+    <style name="ThemeOverlay.SiBantu.CardWhite" parent="">
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="elevationOverlayColor">@android:color/transparent</item>
+        <item name="elevationOverlayAccentColor">@android:color/transparent</item>
+        <item name="colorSurface">@color/card_white</item>
+        <item name="colorSurfaceContainerLowest">@color/card_white</item>
+        <item name="colorSurfaceContainerLow">@color/card_white</item>
+        <item name="colorSurfaceContainer">@color/card_white</item>
+        <item name="colorSurfaceContainerHigh">@color/card_white</item>
+        <item name="colorSurfaceContainerHighest">@color/card_white</item>
+    </style>
+
+    <!-- Style kartu putih solid (#FFFFFF) yang dipakai ulang di seluruh kontainer/kartu aplikasi -->
+    <style name="Widget.SiBantu.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="materialThemeOverlay">@style/ThemeOverlay.SiBantu.CardWhite</item>
+        <item name="cardBackgroundColor">@color/card_white</item>
+        <item name="cardCornerRadius">22dp</item>
+        <item name="cardElevation">3dp</item>
+        <item name="strokeColor">@color/sibantu_border</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+    </style>
+
+    <!-- Overlay khusus kartu Tentang SiBantu: mematikan tonal tint/elevation overlay Material 3 agar tetap #FFFFFF murni -->
+    <style name="ThemeOverlay.SiBantu.AboutCardWhite" parent="">
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="elevationOverlayColor">@android:color/transparent</item>
+        <item name="elevationOverlayAccentColor">@android:color/transparent</item>
+        <item name="colorSurface">@color/card_white</item>
+        <item name="colorSurfaceContainerLowest">@color/card_white</item>
+        <item name="colorSurfaceContainerLow">@color/card_white</item>
+        <item name="colorSurfaceContainer">@color/card_white</item>
+        <item name="colorSurfaceContainerHigh">@color/card_white</item>
+        <item name="colorSurfaceContainerHighest">@color/card_white</item>
+    </style>
+
+    <!-- Style kartu putih solid (#FFFFFF) dipakai ulang di seluruh kontainer halaman Tentang SiBantu -->
+    <style name="Widget.SiBantu.AboutCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="materialThemeOverlay">@style/ThemeOverlay.SiBantu.AboutCardWhite</item>
+        <item name="cardBackgroundColor">@color/card_white</item>
+        <item name="cardCornerRadius">22dp</item>
+        <item name="cardElevation">3dp</item>
+        <item name="strokeColor">@color/about_card_border</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+    </style>
+</resources>

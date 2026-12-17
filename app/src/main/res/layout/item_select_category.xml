@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardCategoryItem"
+    style="@style/Widget.SiBantu.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardCornerRadius="22dp"
+    app:cardElevation="3dp"
+    app:strokeColor="@color/sibantu_border"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="16dp">
+
+        <!-- Lingkaran ikon kategori dari bg_cat_* & ic_cat_* -->
+        <FrameLayout
+            android:id="@+id/boxCategoryIcon"
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_cat_servis_ac">
+
+            <ImageView
+                android:id="@+id/ivCategoryIcon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no"
+                tools:src="@drawable/ic_cat_servis_ac" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvCategoryName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFamily="@font/plus_jakarta_sans_bold"
+                android:maxLines="1"
+                android:textColor="@color/sibantu_ink"
+                android:textSize="16sp"
+                tools:text="Servis AC" />
+
+            <TextView
+                android:id="@+id/tvCategoryDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/plus_jakarta_sans_regular"
+                android:lineSpacingExtra="2dp"
+                android:maxLines="2"
+                android:textColor="@color/sibantu_text_secondary"
+                android:textSize="13sp"
+                tools:text="Cuci AC, isi freon, bongkar pasang, dan lain-lain" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/ivCategoryRadio"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_radio_unchecked" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

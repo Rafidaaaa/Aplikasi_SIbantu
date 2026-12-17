@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardNotificationItem"
+    style="@style/Widget.SiBantu.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardCornerRadius="22dp"
+    app:cardElevation="3dp"
+    app:strokeColor="@color/about_card_border"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="top"
+        android:orientation="horizontal"
+        android:paddingHorizontal="18dp"
+        android:paddingVertical="18dp">
+
+        <!-- Ikon perisai dalam lingkaran lembut (sesuai 17_notifikasi_daftar.png) -->
+        <FrameLayout
+            android:id="@+id/boxNotifIcon"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:background="@drawable/bg_circle_mint">
+
+            <ImageView
+                android:id="@+id/ivNotifIcon"
+                android:layout_width="23dp"
+                android:layout_height="23dp"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no"
+                tools:src="@drawable/ic_shield_check_filled" />
+        </FrameLayout>
+
+        <!-- Konten kartu notifikasi -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Baris pengirim: Admin SiBantu + label Resmi + titik hijau belum dibaca -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvSenderName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/plus_jakarta_sans_medium"
+                    android:text="@string/notifications_sender_admin"
+                    android:textColor="@color/sibantu_ink"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvSenderBadge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:background="@drawable/bg_badge_mint_pill"
+                    android:fontFamily="@font/plus_jakarta_sans_semibold"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="2dp"
+                    android:text="@string/notifications_label_official"
+                    android:textColor="@color/sibantu_primary"
+                    android:textSize="11sp" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <!-- Titik hijau penanda belum dibaca (sesuai 17_notifikasi_daftar.png) -->
+                <View
+                    android:id="@+id/dotUnread"
+                    android:layout_width="9dp"
+                    android:layout_height="9dp"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_dot_green" />
+            </LinearLayout>
+
+            <!-- Judul notifikasi -->
+            <TextView
+                android:id="@+id/tvNotifTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/plus_jakarta_sans_bold"
+                android:lineSpacingExtra="2dp"
+                android:maxLines="2"
+                android:textColor="@color/sibantu_ink"
+                android:textSize="15.5sp"
+                tools:text="Akun Penyedia Jasamu Sudah Terverifikasi" />
+
+            <!-- Isi singkat notifikasi dari API -->
+            <TextView
+                android:id="@+id/tvNotifMessage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/plus_jakarta_sans_regular"
+                android:lineSpacingExtra="3dp"
+                android:maxLines="3"
+                android:textColor="@color/sibantu_text_secondary"
+                android:textSize="13.5sp"
+                tools:text="Selamat! Pendaftaran penyedia jasamu telah disetujui admin. Ketuk untuk membaca pesan lengkap." />
+
+            <!-- Baris bawah: waktu di kiri dan "Lihat pesan >" di kanan -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvNotifTime"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/plus_jakarta_sans_regular"
+                    android:textColor="@color/sibantu_text_secondary"
+                    android:textSize="12sp"
+                    tools:text="Baru saja" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/plus_jakarta_sans_semibold"
+                        android:text="@string/notifications_view_message"
+                        android:textColor="@color/sibantu_ink"
+                        android:textSize="12.5sp" />
+
+                    <ImageView
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:layout_marginStart="2dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_chevron_right"
+                        app:tint="@color/sibantu_ink" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

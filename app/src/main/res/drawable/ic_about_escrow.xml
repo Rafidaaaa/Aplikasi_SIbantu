@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Segel bergerigi halus -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M12,2.8 L14.4,4.2 L17.2,4.2 L18.6,6.6 L21,8 L20.4,10.7 L21.2,13.4 L19.4,15.5 L19,18.3 L16.3,19.1 L14.4,21.2 L12,20.2 L9.6,21.2 L7.7,19.1 L5,18.3 L4.6,15.5 L2.8,13.4 L3.6,10.7 L3,8 L5.4,6.6 L6.8,4.2 L9.6,4.2 Z"
+        android:strokeColor="@color/sibantu_sun_icon"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.9" />
+    <!-- Centang di tengah -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M8.8,12.2 L11,14.4 L15.4,9.8"
+        android:strokeColor="@color/sibantu_sun_icon"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2" />
+</vector>

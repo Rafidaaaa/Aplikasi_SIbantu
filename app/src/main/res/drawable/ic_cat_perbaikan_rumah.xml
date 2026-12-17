@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Perbaikan Rumah (palu dan kunci pas silang) sesuai docs/desain/22_pilih_kategori.png (#123F45) -->
+    <path
+        android:fillColor="@color/sibantu_primary_deep"
+        android:pathData="M18.9,21l-5.475,-5.475l2.1,-2.1L21,18.9zM5.1,21L3,18.9L9.9,12l-1.7,-1.7l-0.7,0.7l-1.275,-1.275v2.05l-0.7,0.7L2.5,9.45l0.7,-0.7h2.05L4,7.5l3.55,-3.55q0.5,-0.5 1.075,-0.725T9.8,3t1.175,0.225t1.075,0.725l-2.3,2.3L11,7.5l-0.7,0.7L12,9.9l2.25,-2.25q-0.1,-0.275 -0.162,-0.575t-0.063,-0.6q0,-1.475 1.013,-2.488t2.487,-1.012q0.375,0 0.713,0.075t0.687,0.225L16.45,5.75l1.8,1.8l2.475,-2.475q0.175,0.35 0.238,0.687t0.062,0.713q0,1.475 -1.012,2.488t-2.488,1.012q-0.3,0 -0.6,-0.05t-0.575,-0.175z" />
+</vector>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Panah kanan atas -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M11,9.2 L19.5,9.2 M16.3,6 L19.5,9.2 L16.3,12.4"
+        android:strokeColor="@color/sibantu_primary_deep"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.1" />
+    <!-- Panah kiri bawah -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M13,14.8 L4.5,14.8 M7.7,11.6 L4.5,14.8 L7.7,18"
+        android:strokeColor="@color/sibantu_primary_deep"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.1" />
+</vector>

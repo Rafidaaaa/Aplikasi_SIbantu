@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingHorizontal="@dimen/spacing_lg">
+
+    <!-- Ilustrasi utama 4:3 sesuai img_onboarding_1/2/3 -->
+    <ImageView
+        android:id="@+id/ivIllustration"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@string/cd_onboarding_illustration"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toTopOf="@id/layoutIndicator"
+        app:layout_constraintDimensionRatio="4:3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_max="255dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.44"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:layout_constraintWidth_percent="0.92"
+        tools:src="@drawable/img_onboarding_1" />
+
+    <!-- Indikator 3 titik tepat di bawah ilustrasi -->
+    <LinearLayout
+        android:id="@+id/layoutIndicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@id/tvTitleDark"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivIllustration">
+
+        <View
+            android:id="@+id/dot1"
+            android:layout_width="@dimen/indicator_active_width"
+            android:layout_height="@dimen/indicator_inactive_size"
+            android:background="@drawable/bg_dot_active" />
+
+        <View
+            android:id="@+id/dot2"
+            android:layout_width="@dimen/indicator_inactive_size"
+            android:layout_height="@dimen/indicator_inactive_size"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/bg_dot_inactive" />
+
+        <View
+            android:id="@+id/dot3"
+            android:layout_width="@dimen/indicator_inactive_size"
+            android:layout_height="@dimen/indicator_inactive_size"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/bg_dot_inactive" />
+    </LinearLayout>
+
+    <!-- Judul baris 1 (warna gelap #14262E) -->
+    <TextView
+        android:id="@+id/tvTitleDark"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:fontFamily="@font/plus_jakarta_sans_extrabold"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:letterSpacing="-0.02"
+        android:textColor="@color/sibantu_ink"
+        android:textSize="28sp"
+        app:layout_constraintBottom_toTopOf="@id/tvTitlePrimary"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layoutIndicator"
+        tools:text="@string/onboarding_1_title_dark" />
+
+    <!-- Judul baris 2 (warna hijau utama #0E8573) -->
+    <TextView
+        android:id="@+id/tvTitlePrimary"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:fontFamily="@font/plus_jakarta_sans_extrabold"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:letterSpacing="-0.02"
+        android:textColor="@color/sibantu_primary"
+        android:textSize="28sp"
+        app:layout_constraintBottom_toTopOf="@id/tvDescription"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTitleDark"
+        tools:text="@string/onboarding_1_title_primary" />
+
+    <!-- Teks deskripsi (#5A7077) -->
+    <TextView
+        android:id="@+id/tvDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:fontFamily="@font/plus_jakarta_sans_regular"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:paddingHorizontal="@dimen/spacing_sm"
+        android:textColor="@color/sibantu_text_secondary"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTitlePrimary"
+        tools:text="@string/onboarding_1_desc" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

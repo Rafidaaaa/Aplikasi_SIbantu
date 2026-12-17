@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+
+    <!-- Titik aksen hijau-mint di kiri atas lonceng (sesuai 16_notifikasi_kosong.png) -->
+    <path
+        android:fillColor="#47B5A0"
+        android:pathData="M15,25m-2.6,0a2.6,2.6 0,1 1,5.2 0a2.6,2.6 0,1 1,-5.2 0" />
+
+    <!-- Titik aksen oranye-persik di kanan bawah lonceng -->
+    <path
+        android:fillColor="#F4A261"
+        android:pathData="M56,48.5m-2.8,0a2.8,2.8 0,1 1,5.6 0a2.8,2.8 0,1 1,-5.6 0" />
+
+    <!-- Lonceng putih dengan garis tepi hijau utama -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,18 C27.8,18 22.5,23.6 22.5,31.5 V40.5 L18.5,46.2 C18,46.9 18.5,47.8 19.4,47.8 H52.6 C53.5,47.8 54,46.9 53.5,46.2 L49.5,40.5 V31.5 C49.5,23.6 44.2,18 36,18 Z"
+        android:strokeWidth="2.6"
+        android:strokeColor="#0E8573"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Gagang atas kecil di puncak lonceng -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M33.5,18 C33.5,16.4 34.6,15.3 36,15.3 C37.4,15.3 38.5,16.4 38.5,18"
+        android:strokeWidth="2.4"
+        android:strokeColor="#0E8573"
+        android:strokeLineCap="round" />
+
+    <!-- Lidah lonceng di bagian bawah -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M31.8,47.8 C32.3,50.8 34,52.6 36,52.6 C38,52.6 39.7,50.8 40.2,47.8"
+        android:strokeWidth="2.6"
+        android:strokeColor="#0E8573"
+        android:strokeLineCap="round" />
+
+    <!-- Lencana target oranye di kanan atas lonceng -->
+    <path
+        android:fillColor="#FDE8D6"
+        android:pathData="M48.5,23.5m-7.5,0a7.5,7.5 0,1 1,15 0a7.5,7.5 0,1 1,-15 0"
+        android:strokeWidth="2.5"
+        android:strokeColor="#F07F2D" />
+
+    <path
+        android:fillColor="#F07F2D"
+        android:pathData="M48.5,23.5m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+</vector>

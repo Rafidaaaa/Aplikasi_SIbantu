@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootSplash"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash_gradient"
+    tools:context=".ui.splash.SplashActivity">
+
+    <!-- Guideline 10% dari atas untuk posisi garis lingkaran kiri-atas -->
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideTopLeftRing"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.10" />
+
+    <!-- 2. Lingkaran besar transparan di kanan atas (terpotong tepi atas & kanan) -->
+    <ImageView
+        android:id="@+id/ivDecorTopRight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:importantForAccessibility="no"
+        android:src="@drawable/bg_splash_circle_top_right"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 3a. Garis lingkaran tipis di kiri atas -->
+    <ImageView
+        android:id="@+id/ivDecorTopLeft"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:importantForAccessibility="no"
+        android:src="@drawable/bg_splash_ring_top_left"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/guideTopLeftRing" />
+
+    <!-- 3b. Garis lingkaran tipis di kanan bawah -->
+    <ImageView
+        android:id="@+id/ivDecorBottomRight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="72dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/bg_splash_ring_bottom_right"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- 4. Garis bentuk rumah samar di kiri bawah -->
+    <ImageView
+        android:id="@+id/ivDecorHouse"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="54dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/bg_splash_house_bottom_left"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- 5 & 6. Logo di dalam lingkaran putih + 3 cincin transparan, diikuti judul & subjudul -->
+    <LinearLayout
+        android:id="@+id/layoutBrand"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/spacing_lg"
+        app:layout_constraintBottom_toTopOf="@id/layoutFooter"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.52">
+
+        <FrameLayout
+            android:layout_width="176dp"
+            android:layout_height="176dp">
+
+            <!-- Cincin terluar (paling lembut) -->
+            <View
+                android:layout_width="176dp"
+                android:layout_height="176dp"
+                android:background="@drawable/bg_splash_halo_outer" />
+
+            <!-- Cincin tengah -->
+            <View
+                android:layout_width="146dp"
+                android:layout_height="146dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_splash_halo_middle" />
+
+            <!-- Cincin tepi dalam -->
+            <View
+                android:layout_width="132dp"
+                android:layout_height="132dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_splash_halo_inner" />
+
+            <!-- Lingkaran putih pembungkus logo SiBantu (terpotong bulat rapi dengan MaterialCardView) -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="124dp"
+                android:layout_height="124dp"
+                android:layout_gravity="center"
+                app:cardBackgroundColor="@color/sibantu_surface"
+                app:cardCornerRadius="62dp"
+                app:cardElevation="0dp"
+                app:cardPreventCornerOverlap="false"
+                app:strokeWidth="0dp">
+
+                <ImageView
+                    android:id="@+id/ivLogo"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/cd_logo_sibantu"
+                    android:padding="8dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/logo_sibantu" />
+            </com.google.android.material.card.MaterialCardView>
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvAppName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:fontFamily="@font/plus_jakarta_sans_extrabold"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.02"
+            android:text="@string/splash_title"
+            android:textColor="@color/sibantu_on_primary"
+            android:textSize="32sp" />
+
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:fontFamily="@font/plus_jakarta_sans_regular"
+            android:text="@string/splash_subtitle"
+            android:textColor="@color/sibantu_white_86"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <!-- 7. Footer bawah: tiga titik (tengah oranye lebih panjang) dan teks "Bengkalis, Riau" -->
+    <LinearLayout
+        android:id="@+id/layoutFooter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="6dp"
+                android:layout_height="6dp"
+                android:background="@drawable/bg_splash_dot_white" />
+
+            <View
+                android:layout_width="16dp"
+                android:layout_height="6dp"
+                android:layout_marginHorizontal="6dp"
+                android:background="@drawable/bg_splash_dot_orange" />
+
+            <View
+                android:layout_width="6dp"
+                android:layout_height="6dp"
+                android:background="@drawable/bg_splash_dot_white" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvRegion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="@font/plus_jakarta_sans_medium"
+            android:text="@string/splash_region"
+            android:textColor="@color/sibantu_white_84"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

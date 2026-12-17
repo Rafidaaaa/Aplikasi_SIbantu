@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <!-- Latar lingkaran Perbaikan Rumah (#D9F4EE) sesuai docs/desain/22_pilih_kategori.png -->
+    <solid android:color="@color/sibantu_mint" />
+</shape>

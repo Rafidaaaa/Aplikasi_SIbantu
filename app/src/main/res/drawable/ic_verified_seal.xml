@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Ikon lencana segel centang (Terverifikasi) -->
+    <path
+        android:fillColor="@color/sibantu_primary"
+        android:pathData="M23,12l-2.44,-2.79 0.34,-3.69 -3.61,-0.82 -1.89,-3.2L12,2.96 8.6,1.5 6.71,4.69 3.1,5.5l0.34,3.7L1,12l2.44,2.79 -0.34,3.7 3.61,0.82L8.6,22.5l3.4,-1.47 3.4,1.46 1.89,-3.19 3.61,-0.82 -0.34,-3.69L23,12zM19.09,13.84l0.28,2.99 -2.93,0.66 -1.54,2.6L12,18.89l-2.9,1.2 -1.54,-2.6 -2.93,-0.66 0.28,-2.99L2.96,12l1.95,-2.24 -0.28,-2.99 2.93,-0.66 1.54,-2.6L12,4.71l2.9,-1.2 1.54,2.6 2.93,0.66 -0.28,2.99L21.04,12l-1.95,1.84z" />
+    <path
+        android:fillColor="@color/sibantu_primary"
+        android:pathData="M10.09,15.5l-3.09,-3.1 1.42,-1.42 1.67,1.68 4.92,-4.93 1.42,1.42z" />
+</vector>
